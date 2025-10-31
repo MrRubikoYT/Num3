@@ -1,0 +1,14 @@
+C:\Users\Rubiko\source\repos\Num3\Num3\bin\Debug\net8.0\Num3.exe
+C:\Users\Rubiko\source\repos\Num3\Num3\bin\Debug\net8.0\Num3.deps.json
+C:\Users\Rubiko\source\repos\Num3\Num3\bin\Debug\net8.0\Num3.runtimeconfig.json
+C:\Users\Rubiko\source\repos\Num3\Num3\bin\Debug\net8.0\Num3.dll
+C:\Users\Rubiko\source\repos\Num3\Num3\bin\Debug\net8.0\Num3.pdb
+C:\Users\Rubiko\source\repos\Num3\Num3\obj\Debug\net8.0\Num3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rubiko\source\repos\Num3\Num3\obj\Debug\net8.0\Num3.AssemblyInfoInputs.cache
+C:\Users\Rubiko\source\repos\Num3\Num3\obj\Debug\net8.0\Num3.AssemblyInfo.cs
+C:\Users\Rubiko\source\repos\Num3\Num3\obj\Debug\net8.0\Num3.csproj.CoreCompileInputs.cache
+C:\Users\Rubiko\source\repos\Num3\Num3\obj\Debug\net8.0\Num3.dll
+C:\Users\Rubiko\source\repos\Num3\Num3\obj\Debug\net8.0\refint\Num3.dll
+C:\Users\Rubiko\source\repos\Num3\Num3\obj\Debug\net8.0\Num3.pdb
+C:\Users\Rubiko\source\repos\Num3\Num3\obj\Debug\net8.0\Num3.genruntimeconfig.cache
+C:\Users\Rubiko\source\repos\Num3\Num3\obj\Debug\net8.0\ref\Num3.dll
